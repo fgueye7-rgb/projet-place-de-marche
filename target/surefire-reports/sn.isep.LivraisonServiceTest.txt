@@ -1,0 +1,40 @@
+-------------------------------------------------------------------------------
+Test set: sn.isep.LivraisonServiceTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.051 s <<< FAILURE! -- in sn.isep.LivraisonServiceTest
+sn.isep.LivraisonServiceTest.testFraisDeLivraisonPositif -- Time elapsed: 0.009 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The declared package "sn.isep.service" does not match the expected package "sn.isep"
+
+	at sn.isep.LivraisonServiceTest.<init>(LivraisonServiceTest.java:1)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+sn.isep.LivraisonServiceTest.testCommandeEstLivree -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The declared package "sn.isep.service" does not match the expected package "sn.isep"
+
+	at sn.isep.LivraisonServiceTest.<init>(LivraisonServiceTest.java:1)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+sn.isep.LivraisonServiceTest.testLivraisonADakar -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The declared package "sn.isep.service" does not match the expected package "sn.isep"
+
+	at sn.isep.LivraisonServiceTest.<init>(LivraisonServiceTest.java:1)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
